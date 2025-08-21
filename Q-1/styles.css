@@ -1,0 +1,48 @@
+
+
+
+*{
+padding: 10px;
+margin: 5px;
+box-sizing: border-box;
+}
+
+nav ul li a{
+    color: red;
+}
+
+header > nav > h2 {
+  color: white;
+  background-color: black;
+}
+
+nav > p:first-of-type {
+  color: red;
+}
+
+a[href] {
+  color: red;
+  text-decoration: none;
+}
+
+a[class="active"] {
+  color: blue;
+  text-decoration: underline;
+}
+a[target="_self"] {
+  background-color: yellow;
+}
+
+p:last-of-type::after {
+  content: "...";
+}
+ul {
+  list-style-type: disc;
+}
+ul li::marker {
+  color: green;
+}
+p:nth-of-type(2)::first-letter {
+  color: red;
+  font-size: 30px;
+}

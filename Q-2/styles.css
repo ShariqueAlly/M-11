@@ -1,0 +1,22 @@
+/* 1. Descendant combinator → remove bullets + underline */
+nav ul li a {
+  list-style-type: none;
+  text-decoration: none;
+}
+
+/* also remove bullets from list itself */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* 2. Child combinator → display menu list items inline */
+nav > ul > li {
+  display: inline;
+}
+
+/* 3. Adjacent sibling combinator → margin between menu list items */
+nav ul li + li {
+  margin-left: 20px;
+}
